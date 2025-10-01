@@ -1,5 +1,5 @@
 # Stage 1: Build app
-FROM node:20-alpine AS build  # 👈 Nâng lên Node 20 để fix warning Vite
+FROM node:20-alpine AS build
 WORKDIR /app
 COPY package*.json ./
 RUN npm install
